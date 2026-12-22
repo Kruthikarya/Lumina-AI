@@ -1,4 +1,4 @@
-﻿# Lumina AI - Student Career Console
+﻿# Lumina AI an AI-driven youth employability and skill development platform for career readiness and opportunity alignment
 
 **Intelligent AI-Based System for Youth Employability Enhancement and Skill Development for Sustainable Socio-Economic Growth**
 
