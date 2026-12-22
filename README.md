@@ -152,9 +152,8 @@ Lumina/
 ├── .github/                          # GitHub workflows & templates
 └── README.md
 ```
-## 🚀 Getting Started
-<img width="1906" height="907" alt="Screenshot 2026-10-29 180640" src="https://github.com/user-attachments/assets/9a5b235d-e341-4678-a152-c4f5ba743d06" />
 
+<img width="1906" height="907" alt="Screenshot 2026-10-29 180640" src="https://github.com/user-attachments/assets/9a5b235d-e341-4678-a152-c4f5ba743d06" />
 <img width="1917" height="911" alt="Screenshot 2026-10-29 175525" src="https://github.com/user-attachments/assets/dc06287b-e66a-4e02-ba86-ec0eb530db39" /> <img width="1907" height="897" alt="Screenshot 2026-12-22 225030" src="https://github.com/user-attachments/assets/2e2dd31a-4961-4d64-817e-54740edac106" />
 <img width="1907" height="871" alt="Screenshot 2026-10-29 175606" src="https://github.com/user-attachments/assets/fd405259-2c26-47f7-9bc8-d40abd82674b" />
 <img width="1896" height="876" alt="Screenshot 2026-10-29 175628" src="https://github.com/user-attachments/assets/fcf4be1e-eee3-4508-9f2d-4c33c535e4ef" />
@@ -165,7 +164,7 @@ Lumina/
 <img width="1905" height="898" alt="Screenshot 2026-10-29 180907" src="https://github.com/user-attachments/assets/7f4b31fe-f301-4530-af1f-5e7ae3c0debc" />
 <img width="1892" height="886" alt="Screenshot 2026-10-29 181027" src="https://github.com/user-attachments/assets/93828c39-a4f7-4538-9f02-62dae9c9c35a" />
 
-
+## 🚀 Getting Started
 ### Prerequisites
 - Node.js 22+
 - Docker & Docker Compose (for containerized deployment)
