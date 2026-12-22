@@ -30,7 +30,7 @@ Lumina AI is a comprehensive career development platform designed to help studen
 - **Platform Analytics** - System-wide metrics, engagement tracking, and usage reports
 - **Content Management** - Manage aptitude questions, interview templates, and learning resources
 
-## 🛠 Tech Stack
+##🛠 Tech Stack Used
 
 ### Backend
 | Category | Technologies |
